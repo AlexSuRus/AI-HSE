@@ -1,0 +1,21 @@
+# Secrets
+.env
+
+# Virtualenvs
+.venv/
+.venv.broken/
+venv/
+
+# Python caches
+__pycache__/
+.pycache/
+*.pyc
+
+# IDE
+.idea/
+
+# OS
+.DS_Store
+
+# Local data (ephemeral; app regenerates)
+data/*.json
